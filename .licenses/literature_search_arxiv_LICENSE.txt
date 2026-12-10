@@ -1,0 +1,2 @@
+Notice recorded on 2026-12-09:
+Using arXiv API via literature-search-arxiv skill. Please check the arXiv API Terms of Use at https://info.arxiv.org/help/api/index.html and review individual paper licenses (e.g., CC BY / arXiv non-exclusive license) before distributing copies.

@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BASICS: A Local-First Assistant to Save Data-Center Water and Build Everyday Skills</title>
+  <meta name="description" content="A phone-based assistant that routes everyday tasks through local rules, offline study cards, and an on-device model.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a class="brand-wordmark" href="#top" aria-label="BASICs home">BASICs</a>
+
+        <nav aria-label="Primary sections">
+          <ul class="nav-links">
+            <li><a href="#approach">How it works</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+            <li><a href="#testing">Testing</a></li>
+            <li><a href="#research">Research</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-primary nav-cta-desktop" href="https://github.com/Suryansh7174/BASICs" target="_blank" rel="noopener noreferrer">
+          <span>View the GitHub repository</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7"></path>
+            <path d="M8 7h9v9"></path>
+          </svg>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open section navigation">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+
+      <div class="mobile-drawer" id="mobile-drawer" hidden>
+        <a href="#problem">The problem</a>
+        <a href="#approach">How it works</a>
+        <a href="#privacy">Privacy and control</a>
+        <a href="#study-writing">Study and writing support</a>
+        <a href="#testing">What has been tested</a>
+        <a href="#research">Research basis</a>
+        <a class="btn btn-primary" href="https://github.com/Suryansh7174/BASICs" target="_blank" rel="noopener noreferrer">View the GitHub repository</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-headline" id="hero-title">BASICS: A Local-First Assistant to Save Data&#8209;Center Water and Build Everyday Skills</h1>
+            <p class="hero-subcopy">A phone-based assistant that routes everyday tasks through local rules, offline study cards, and an on-device model.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="https://github.com/Suryansh7174/BASICs" target="_blank" rel="noopener noreferrer">
+                <span>View the GitHub repository</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7"></path>
+                  <path d="M8 7h9v9"></path>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#approach">Explore how it works</a>
+            </div>
+          </div>
+
+          <aside class="specimen-placard" aria-label="Deterministic routing schedule overview">
+            <div class="placard-header">
+              <h2 class="placard-title">Deterministic Routing Schedule</h2>
+              <div class="status-tags">
+                <span class="tag tag-verified">Android 16 emulator tested</span>
+                <span class="tag tag-experimental">Physical ARM64: Experimental</span>
+              </div>
+            </div>
+
+            <table class="schedule-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Level 1 (<span class="tabular">&lt; 5 ms</span> rules)</th>
+                  <td>Arithmetic (<span class="inline-token">25 * 4</span>), conversions (<span class="inline-token">15 km to m</span>), dates, saved facts, and confirmed timers.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Level 2 (<span class="tabular">30</span> study cards)</th>
+                  <td>Matches prompts like <span class="inline-token">Ohm's law</span> using BM25 + hashed vectors; returns up to 3 cited facts.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Level 3 (Qwen3-0.6B offline)</th>
+                  <td>Pre-installed 4-bit weights (<span class="tabular">331.2 MiB</span>) run on the phone for plain study explanations.</td>
+                </tr>
+                <tr>
+                  <th scope="row">Honesty check offline</th>
+                  <td>Declines rare unverified trivia offline instead of guessing unsupported dates or numbers.</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="schedule-footnote"><strong>BASICs</strong>: <em>Basic Assistant Stored Locally on Chipset</em>. Optional Live Web is off until enabled.</p>
+          </aside>
+        </div>
+      </div>
+
+      <div class="hero-strip-wrap">
+        <div class="container">
+          <div class="tier-strip" aria-label="Three local routing stages and research context">
+            <article class="tier-step-card">
+              <div class="tier-step-top">
+                <h2 class="tier-step-title">Level 1: Rules</h2>
+              </div>
+              <div class="tier-step-meta">
+                <svg class="tier-step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="4" y1="21" x2="4" y2="14"></line>
+                  <line x1="4" y1="10" x2="4" y2="3"></line>
+                  <line x1="12" y1="21" x2="12" y2="12"></line>
+                  <line x1="12" y1="8" x2="12" y2="3"></line>
+                  <line x1="20" y1="21" x2="20" y2="16"></line>
+                  <line x1="20" y1="12" x2="20" y2="3"></line>
+                  <line x1="1" y1="14" x2="7" y2="14"></line>
+                  <line x1="9" y1="8" x2="15" y2="8"></line>
+                  <line x1="17" y1="16" x2="23" y2="16"></line>
+                </svg>
+                <span class="tier-step-num tabular">01</span>
+              </div>
+              <p class="tier-step-copy">Exact math, units, clock time, and saved facts resolve without waking neural weights.</p>
+            </article>
+
+            <span class="tier-flow-arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="1" y1="7" x2="17" y2="7"></line>
+                <polyline points="12 2 18 7 12 12"></polyline>
+              </svg>
+            </span>
+
+            <article class="tier-step-card">
+              <div class="tier-step-top">
+                <h2 class="tier-step-title">Level 2: Study Cards</h2>
+              </div>
+              <div class="tier-step-meta">
+                <svg class="tier-step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <span class="tier-step-num tabular">02</span>
+              </div>
+              <p class="tier-step-copy">Ranks <span class="tabular">30</span> reference cards and opens <span class="tabular">12</span> human writing guides with tips.</p>
+            </article>
+
+            <span class="tier-flow-arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="1" y1="7" x2="17" y2="7"></line>
+                <polyline points="12 2 18 7 12 12"></polyline>
+              </svg>
+            </span>
+
+            <article class="tier-step-card">
+              <div class="tier-step-top">
+                <h2 class="tier-step-title">Level 3: Qwen3-0.6B</h2>
+              </div>
+              <div class="tier-step-meta">
+                <svg class="tier-step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                  <line x1="20" y1="9" x2="23" y2="9"></line>
+                  <line x1="20" y1="14" x2="23" y2="14"></line>
+                  <line x1="1" y1="9" x2="4" y2="9"></line>
+                  <line x1="1" y1="14" x2="4" y2="14"></line>
+                </svg>
+                <span class="tier-step-num tabular">03</span>
+              </div>
+              <p class="tier-step-copy">Runs <span class="tabular">347,251,840</span>-byte 4-bit weights offline on device via LiteRT-LM.</p>
+            </article>
+
+            <span class="tier-flow-arrow" aria-hidden="true">
+              <svg viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="1" y1="7" x2="17" y2="7"></line>
+                <polyline points="12 2 18 7 12 12"></polyline>
+              </svg>
+            </span>
+
+            <article class="tier-step-card">
+              <div class="tier-step-top">
+                <h2 class="tier-step-title">Honest Refusal</h2>
+              </div>
+              <div class="tier-step-meta">
+                <svg class="tier-step-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                <span class="tier-step-num tabular">04</span>
+              </div>
+              <p class="tier-step-copy">Blocks rare unverified trivia offline instead of inventing confident-sounding numbers.</p>
+            </article>
+
+            <aside class="water-citation-card" aria-label="External research estimate on cloud cooling water">
+              <h2 class="water-card-title">Cloud Cooling Water Research</h2>
+              <p class="water-card-figure tabular">~500 mL per 10–50 GPT&#8209;3 replies</p>
+              <p class="water-card-note">
+                Estimated in <a href="https://arxiv.org/abs/2304.03271" target="_blank" rel="noopener noreferrer">Li et al. (2023)</a> depending on data-center region and weather. BASICs makes no claim of measured liters saved.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="problem-title">Why divert routine queries off the cloud?</h2>
+          <p class="section-lead">Built around NCERT Sub-theme 3 (<em>Mathematical Modelling and Computational Thinking</em>), BASICs examines how everyday mobile prompts use remote energy, connectivity, and human attention.</p>
+        </div>
+
+        <div class="split-grid">
+          <div>
+            <div class="prose-measure">
+              <p>People frequently send straightforward arithmetic, unit conversions, clock checks, and routine letters to cloud chatbots. Every request travels over a network to run inside a remote data center.</p>
+              <p>In a peer-reviewed estimate by Li, Yang, Islam, and Ren (<a href="https://arxiv.org/abs/2304.03271" target="_blank" rel="noopener noreferrer"><em>Making AI Less "Thirsty"</em>, 2023</a>), serving a short GPT-3 conversation of 10 to 50 medium requests evaporates roughly a 500 mL bottle of freshwater for cooling and grid electricity, varying with server region and season. Separately, Luccioni, Jernite, and Strubell (<a href="https://arxiv.org/abs/2311.16863" target="_blank" rel="noopener noreferrer"><em>Power Hungry Processing</em>, ACM FAccT 2024</a>) measured 88 models and found that multi-purpose generative systems required more than ten times the electricity of focused task-specific models on equivalent inputs.</p>
+            </div>
+
+            <ul class="problem-list">
+              <li>
+                <h3 class="problem-item-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                  </svg>
+                  <span>Avoidable remote requests</span>
+                </h3>
+                <p>Diverting simple sums and conversions locally lowers unnecessary trips to remote GPU clusters, without guaranteeing a fixed measured volume of water or energy saved.</p>
+              </li>
+              <li>
+                <h3 class="problem-item-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                    <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                    <line x1="1" y1="1" x2="23" y2="23"></line>
+                  </svg>
+                  <span>Patchy classroom or rural connectivity</span>
+                </h3>
+                <p>Online chatbots fail when mobile data drops. Deterministic math, 30 study cards, writing guides, and the bundled Qwen3-0.6B weights work with no network signal.</p>
+              </li>
+              <li>
+                <h3 class="problem-item-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 20h9"></path>
+                    <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+                  </svg>
+                  <span>Practicing everyday writing</span>
+                </h3>
+                <p>Outsourcing every leave note or thank-you email weakens human writing habits. BASICs supplies structured fill-in guides and brief tips rather than ghostwriting personal letters.</p>
+              </li>
+              <li>
+                <h3 class="problem-item-title">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span>Sensitive notes and drafts</span>
+                </h3>
+                <p>Keeping personal reminders inside an encrypted phone vault and evaluating optional AI-app drafts strictly in memory reduces exposure of private notes.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <figure class="diagram-frame">
+              <img src="rsbvp/figures/fig_color_vs_cloud_ai.png" width="1100" height="720" decoding="async" alt="Side-by-side comparison diagram contrasting Regular Cloud Chatbots against BASICs Local-First Model across everyday queries, water and electricity attribution, writing templates, truth checks, and key paper metrics.">
+              <figcaption class="diagram-caption">
+                Comparison chart from project documentation (<span class="code-ref">docs/rsbvp/figures/fig_color_vs_cloud_ai.png</span>) showing attributed external study numbers alongside BASICs' on-device design.
+              </figcaption>
+            </figure>
+
+            <div class="attribution-box">
+              <strong>Note on environmental figures:</strong> Numbers such as ~500 mL of water per 10–50 GPT-3 replies (<a href="https://arxiv.org/abs/2304.03271" target="_blank" rel="noopener noreferrer">Li et al., 2023</a>) and &gt;10x energy ratio (<a href="https://arxiv.org/abs/2311.16863" target="_blank" rel="noopener noreferrer">Luccioni et al., 2024</a>) describe external cloud studies cited as project motivation. BASICs does not measure or promise exact water or power savings per user query.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-paper" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="approach-title">The BASICs approach: three ordered routing levels</h2>
+          <p class="section-lead">Instead of sending every prompt to a heavy language model, <span class="code-ref">BasicsRouter</span> classifies computation difficulty first and escalates only when deterministic rules and study cards are not enough.</p>
+        </div>
+
+        <div class="tier-detail-grid">
+          <article class="tier-detail-box">
+            <h3>1. Fast local rules</h3>
+            <p class="tier-detail-meta">No neural weights (<span class="tabular">&lt; 5 ms</span> UI &amp; writeup target)</p>
+            <p>Recursive-descent arithmetic parsing (<span class="code-ref">MathSolver</span>), explicit unit conversions (<span class="code-ref">LocalUtilities</span>), clock/date checks, AES-256-GCM saved personal facts, and confirmation-gated Android Clock timers, alarms, or Calendar drafts (<span class="code-ref">DeviceActionParser</span>).</p>
+          </article>
+
+          <article class="tier-detail-box">
+            <h3>2. Offline study-card matching</h3>
+            <p class="tier-detail-meta">BM25 + 512-dim signed hash (<span class="tabular">30</span> cards, up to <span class="tabular">3</span> facts)</p>
+            <p><span class="code-ref">Bm25Retriever</span> combines Okapi BM25 (<span class="tabular">k1 = 1.5, b = 0.75</span>) with 512-dimension hashed vectors (<span class="code-ref">VectorCache</span>) across 30 source-labelled reference cards (NCERT, NIST, OpenStax, NASA, WHO, MDN, and CISA) and trims overlap with MMR.</p>
+          </article>
+
+          <article class="tier-detail-box">
+            <h3>3. On-device AI + honesty check</h3>
+            <p class="tier-detail-meta">Pre-installed Qwen3-0.6B INT4 (<span class="tabular">347,251,840</span> bytes, ~<span class="tabular">331.2 MiB</span>)</p>
+            <p>Runs locally via LiteRT-LM (OpenCL GPU/NPU when supported, CPU fallback). Before invoking weights, <span class="code-ref">SemanticIntentRouter</span> blocks rare historical/biographical trivia while offline so BASICs states it cannot verify instead of guessing.</p>
+          </article>
+        </div>
+
+        <div class="live-web-note">
+          <div class="live-web-lead">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <div>
+              <h3>Optional Live Web access (off by default)</h3>
+              <p class="live-web-subnote">Remains disabled until the user switches it on for public news, weather, cricket scores, quotes, or Wikipedia lookups.</p>
+            </div>
+          </div>
+          <p class="live-web-copy">When enabled, <span class="code-ref">LiveWebManager</span> queries keyless public endpoints (Open-Meteo weather, Google News/BBC RSS, ESPNCricinfo RSS, public FX/crypto/stock quotes, and Wikipedia REST) and synthesizes results on the phone with explicit source links rather than calling commercial LLM APIs. Four additional open-weight Apache-2.0 models (SmolLM2 360M, Granite 4.0 350M Q8, Qwen3.5 0.8B Mixed, Qwen3 1.7B Dynamic INT4) or custom <span class="code-ref">.litertlm</span> files can also be downloaded or imported on the Models tab.</p>
+        </div>
+
+        <div class="split-grid">
+          <div class="interactive-panel" aria-labelledby="walkthrough-title">
+            <div class="interactive-header">
+              <h3 id="walkthrough-title">Sample query walkthrough</h3>
+              <p class="interactive-note">Select a prompt to inspect how <span class="code-ref">BasicsRouter</span> classifies it (static mirror of repository rules, not live AI).</p>
+            </div>
+
+            <div class="chip-row" role="group" aria-label="Verified sample queries">
+              <button type="button" class="query-chip" data-sample="math" aria-pressed="true">25 * 4</button>
+              <button type="button" class="query-chip" data-sample="units" aria-pressed="false">15 km to m</button>
+              <button type="button" class="query-chip" data-sample="study" aria-pressed="false">Ohm's law</button>
+              <button type="button" class="query-chip" data-sample="writing" aria-pressed="false">Leave application</button>
+              <button type="button" class="query-chip" data-sample="concept" aria-pressed="false">Why is the sky blue?</button>
+              <button type="button" class="query-chip" data-sample="trivia" aria-pressed="false">When was Ada Lovelace born?</button>
+              <button type="button" class="query-chip" data-sample="weather" aria-pressed="false">Weather in Delhi</button>
+            </div>
+
+            <div class="route-output" aria-live="polite">
+              <div class="route-output-meta">
+                <span id="route-badge" class="tag tag-verified">Level 1: Fast local rules (&lt; 5 ms target)</span>
+                <span id="route-network" class="route-output-source">Offline — zero neural weights loaded</span>
+              </div>
+              <p id="route-title" class="route-output-title">Query: "25 * 4" &rarr; Result: 100</p>
+              <p id="route-detail" class="route-output-detail">Evaluated by MathSolver using deterministic expression parsing (+, -, *, /, ^, %, sqrt, abs, and "% of"). No neural model or network call is used.</p>
+              <p id="route-source" class="route-output-source">Repository truth: lib/domain/engine/math_solver.dart and basics_router.dart</p>
+            </div>
+          </div>
+
+          <div>
+            <div class="diagram-controls" role="group" aria-label="Switch diagram view">
+              <button type="button" class="query-chip" data-diagram="color" aria-pressed="true">Color routing overview</button>
+              <button type="button" class="query-chip" data-diagram="bw" aria-pressed="false">RSBVP black-and-white schematic</button>
+            </div>
+            <figure class="diagram-frame">
+              <img id="approach-diagram-img" src="rsbvp/figures/fig_color_how_basics_works.png" width="1100" height="760" decoding="async" alt="Three-tier BASICs routing flowchart showing Step 0 privacy filter branching to Tier 1 instant rules, Tier 2 offline study library math across 30 NCERT and reference cards, and Tier 3 pre-installed Qwen3-0.6B with honesty check.">
+              <figcaption id="approach-diagram-caption" class="diagram-caption">
+                Routing diagram from project documentation (docs/rsbvp/figures/fig_color_how_basics_works.png): Step 0 filtering in volatile RAM separates instant local rules, 30 offline study cards, and pre-installed&nbsp;Qwen3-0.6B.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="privacy" aria-labelledby="privacy-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="privacy-title">Privacy and user control</h2>
+          <p class="section-lead">Every privacy claim below reflects implemented controls in <span class="code-ref">VaultCryptoStore.kt</span>, <span class="code-ref">BasicsAccessibilityService.kt</span>, <span class="code-ref">AccessibilityDraftGuard.kt</span>, and <span class="code-ref">AndroidManifest.xml</span>.</p>
+        </div>
+
+        <div class="ledger-grid">
+          <div class="ledger-panel">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+              <span>Encrypted vault and strict manifest scope</span>
+            </h3>
+            <ul class="boundary-list">
+              <li><strong>AES-256-GCM local vault:</strong> Saved personal facts (like city or reminder details) are encrypted via <span class="code-ref">AES/GCM/NoPadding</span> with keys held in <span class="code-ref">AndroidKeyStore</span>. Cloud backups are disabled (<span class="code-ref">allowBackup="false"</span>).</li>
+              <li><strong>No broad app-inventory permission:</strong> <span class="code-ref">QUERY_ALL_PACKAGES</span> and <span class="code-ref">SYSTEM_ALERT_WINDOW</span> are omitted; manifest <span class="code-ref">&lt;queries&gt;</span> inspects only five named targets.</li>
+              <li><strong>Honest non-assistive declaration:</strong> <span class="code-ref">isAccessibilityTool</span> is omitted (<span class="code-ref">false</span>) because pre-send suggestions are an optional productivity aid, not a disability service.</li>
+              <li><strong>Factual usage counters only:</strong> Completed phone answers are counted locally after execution; dismissed suggestions are never counted as answered queries.</li>
+            </ul>
+          </div>
+
+          <div class="ledger-panel">
+            <h3>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.78.99 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+              <span>Optional pre-send helper boundaries</span>
+            </h3>
+            <ul class="boundary-list">
+              <li><strong>Off by default + explicit disclosure:</strong> Users must read the in-app disclosure and check an unchecked consent box before opening Android Accessibility Settings.</li>
+              <li><strong>Password &amp; secret rejection:</strong> Inspects only focused editable fields (<span class="tabular">2–1200</span> chars) in allow-listed apps and rejects password inputs, 4–8 digit PIN/OTP codes, card numbers, and API-key formats immediately.</li>
+              <li><strong>RAM-only, no draft history:</strong> Evaluates drafts via volatile <span class="code-ref">PendingDraftHandoff</span> memory, displays a neutral overlay without showing typed text, never logs prompts, and clears references on pause or app switch.</li>
+              <li><strong>Never taps Send:</strong> Users pick <em>Answer with BASICs</em>, <em>Continue in this app</em>, or <em>Dismiss</em> while the original composer draft stays untouched. Includes 1-hour pause, indefinite pause, and a visible notification.</li>
+            </ul>
+          </div>
+        </div>
+
+        <blockquote class="disclosure-quote">
+          <div class="disclosure-meta">
+            <span class="disclosure-label">In-app disclosure shown verbatim before Android Accessibility Settings</span>
+            <span class="disclosure-subnote">Displayed alongside an unchecked consent checkbox; users choose which AI apps are enabled and can pause or turn off the helper anytime.</span>
+          </div>
+          <p>"If you turn this on, BASICs can read text in the AI apps you select so it can offer a local answer before you send. BASICs processes this text on your phone, does not save it as history, and does not send it to an AI service. You can choose which apps are included, pause the feature, or turn it off at any time. Android will show that an accessibility service is active."</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="band band-paper" id="study-writing" aria-labelledby="study-writing-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="study-writing-title">Offline study library and editable writing guides</h2>
+          <p class="section-lead">Instead of replacing student thinking, BASICs stores source-labelled educational cards and outlines that keep the human author in charge of every word.</p>
+        </div>
+
+        <div class="support-grid">
+          <article class="support-box">
+            <h3>30 source-labelled reference cards</h3>
+            <p>Covering physics, mathematics, chemistry, biology, computer science, earth/space science, first aid, digital safety, and plain writing, <span class="code-ref">OfflineCorpus</span> pairs every answer with its publisher, review date, and license metadata—marking time-sensitive notes explicitly.</p>
+            <ul class="source-pills" aria-label="Included educational sources">
+              <li>NCERT Textbooks</li>
+              <li>NIST / BIPM SI</li>
+              <li>OpenStax</li>
+              <li>NASA</li>
+              <li>WHO / NIN</li>
+              <li>MDN Web Docs</li>
+              <li>CISA &amp; I4C</li>
+              <li>PlainLanguage.gov</li>
+            </ul>
+            <p>Each query matches across card keywords and headings, selecting at most three non-redundant key facts offline.</p>
+          </article>
+
+          <article class="support-box">
+            <h3>12 editable human writing templates</h3>
+            <p>Templates act strictly as structured fill-in-the-blank outlines paired with practical writing tips in <span class="code-ref">LocalWritingTemplates</span> and <span class="code-ref">template_composer_sheet.dart</span>. They help students and families organize real details rather than copy chatbot-written text.</p>
+
+            <details class="template-details">
+              <summary>
+                <span>Inspect all 12 built-in writing outlines</span>
+                <svg class="disclosure-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <ul class="template-grid">
+                <li>Leave Application</li>
+                <li>Job / Internship Email</li>
+                <li>Meeting Request</li>
+                <li>Thank-You Note</li>
+                <li>Extension Request</li>
+                <li>Apology &amp; Fix Note</li>
+                <li>Civic / Service Letter</li>
+                <li>Recommendation Request</li>
+                <li>Certificate / Bank Letter</li>
+                <li>Resignation Notice</li>
+                <li>Short Follow-Up</li>
+                <li>Formal Inquiry</li>
+              </ul>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="testing" aria-labelledby="testing-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="testing-title">What has been tested vs. what remains experimental</h2>
+          <p class="section-lead">Keeping emulator evidence separate from untested physical-device targets is essential so no benchmark or compatibility claim goes beyond observed checks.</p>
+        </div>
+
+        <div class="testing-table-wrap">
+          <table class="testing-table">
+            <thead>
+              <tr>
+                <th scope="col">Component / Target</th>
+                <th scope="col">Environment Verified</th>
+                <th scope="col">Observed Status</th>
+                <th scope="col">Honest Notes &amp; Boundaries</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Component / Target">Automated Dart test suites (<span class="tabular">5</span> test files, <span class="tabular">29</span> checks)</td>
+                <td data-label="Environment Verified">Local Flutter SDK (<span class="code-ref">flutter test</span>)</td>
+                <td data-label="Observed Status"><span class="tag tag-verified">Verified (29/29 passed)</span></td>
+                <td data-label="Notes &amp; Boundaries">Covers math parser, unit conversions, BM25/semantic gating, consent/password filters, privacy storage, tablet/dark layouts, and <span class="tabular">1.3x</span> text scaling.</td>
+              </tr>
+              <tr>
+                <td data-label="Component / Target">Core offline routing, Live Weather &amp; <span class="code-ref">Fake AI Editor</span></td>
+                <td data-label="Environment Verified">Android 16 emulator (<span class="code-ref">sdk_gphone64_x86_64</span>, 3-thread CPU)</td>
+                <td data-label="Observed Status"><span class="tag tag-verified">Verified on emulator</span></td>
+                <td data-label="Notes &amp; Boundaries">Verified <span class="code-ref">25*4</span> &amp; <span class="code-ref">15 km to m</span> overlay, password field ignore, draft preservation on return, and Live Weather via Open-Meteo synthesized by Qwen3-0.6B INT4 at <span class="tabular">2.7 tok/s</span> on CPU.</td>
+              </tr>
+              <tr>
+                <td data-label="Component / Target">Physical ARM64 hardware (NPU, OpenCL GPU, battery, thermal limits)</td>
+                <td data-label="Environment Verified">No physical ARM64 phone connected during this pass</td>
+                <td data-label="Observed Status"><span class="tag tag-experimental">Experimental — untested</span></td>
+                <td data-label="Notes &amp; Boundaries">Hardware acceleration speeds on MediaTek/Snapdragon NPUs or GPUs, RAM pressure on larger models, and OEM battery policies need physical-phone verification.</td>
+              </tr>
+              <tr>
+                <td data-label="Component / Target">Third-party AI apps (ChatGPT, Google Gemini, Claude, Perplexity)</td>
+                <td data-label="Environment Verified">Official Play IDs declared in <span class="code-ref">&lt;queries&gt;</span>; not installed on emulator</td>
+                <td data-label="Observed Status"><span class="tag tag-experimental">Experimental — untested</span></td>
+                <td data-label="Notes &amp; Boundaries">Custom editors, WebViews, or app updates can hide drafts or affect overlays; each remains flagged experimental in settings until physically tested.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-paper" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title" id="research-title">Research basis</h2>
+          <p class="section-lead">These 11 papers informed BASICs' architecture and motivation. Papers provide design ideas or background context; BASICs does not claim to have achieved or reproduced the benchmark figures reported inside those papers.</p>
+        </div>
+
+        <h3 class="research-group-heading">Directly applied mechanisms in BASICs</h3>
+        <ul class="research-list">
+          <li>
+            <a class="research-title" href="https://www.cs.cmu.edu/~wing/publications/Wing06.pdf" target="_blank" rel="noopener noreferrer">Computational Thinking (Jeannette M. Wing, 2006)</a>
+            <span class="research-role">Frames problem decomposition, abstraction, and caching structure across BASICs.</span>
+            <span class="research-link">CMU PDF</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2305.05176" target="_blank" rel="noopener noreferrer">FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance (Chen, Zaharia, &amp; Zou, 2023)</a>
+            <span class="research-role">Guides the cascaded ordering of cheap local tiers ahead of neural model execution.</span>
+            <span class="research-link">arXiv:2305.05176</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/0902.2206" target="_blank" rel="noopener noreferrer">Feature Hashing for Large Scale Multitask Learning (Weinberger et al., 2009)</a>
+            <span class="research-role">Implemented in <span class="code-ref">VectorCache</span> (512-dim) and <span class="code-ref">SemanticIntentRouter</span> (256-dim) signed hash projections.</span>
+            <span class="research-link">arXiv:0902.2206</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2507.01079" target="_blank" rel="noopener noreferrer">MobileRAG: Fast, Memory-Efficient On-Device RAG (Park et al., 2025)</a>
+            <span class="research-role">Informs selective fact reduction via MMR inside <span class="code-ref">Bm25Retriever</span> across the 30 study cards.</span>
+            <span class="research-link">arXiv:2507.01079</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2306.00978" target="_blank" rel="noopener noreferrer">AWQ: Activation-aware Weight Quantization (Lin et al., 2024)</a>
+            <span class="research-role">Supports 4-bit weight compression used by the offline <span class="tabular">331.2 MiB</span> on-device model.</span>
+            <span class="research-link">arXiv:2306.00978</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2505.09388" target="_blank" rel="noopener noreferrer">Qwen3 Technical Report (Qwen Team, 2025)</a>
+            <span class="research-role">Documents the open-weight Qwen3-0.6B family pre-installed offline inside BASICs.</span>
+            <span class="research-link">arXiv:2505.09388</span>
+          </li>
+        </ul>
+
+        <h3 class="research-group-heading">Background motivation and architectural inspiration</h3>
+        <ul class="research-list">
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2304.03271" target="_blank" rel="noopener noreferrer">Making AI Less "Thirsty": Uncovering and Addressing the Secret Water Footprint of AI Models (Li et al., 2023)</a>
+            <span class="research-role">Background motivation citing estimated evaporative cooling water (~500 mL per 10–50 medium GPT-3 requests).</span>
+            <span class="research-link">arXiv:2304.03271</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2311.16863" target="_blank" rel="noopener noreferrer">Power Hungry Processing: Watts Driving the Cost of AI Deployment? (Luccioni, Jernite, &amp; Strubell, 2024)</a>
+            <span class="research-role">Background energy comparison (&gt;10x energy use of multi-purpose generative models vs. focused models).</span>
+            <span class="research-link">arXiv:2311.16863</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2406.18665" target="_blank" rel="noopener noreferrer">RouteLLM: Learning to Route LLMs with Preference Data (Ong et al., 2025)</a>
+            <span class="research-role">Conceptual background on query-difficulty routing between weaker and stronger evaluators.</span>
+            <span class="research-link">arXiv:2406.18665</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/1508.07909" target="_blank" rel="noopener noreferrer">Neural Machine Translation of Rare Words with Subword Units (Sennrich, Haddow, &amp; Birch, 2016)</a>
+            <span class="research-role">Background behind subword tokenization concepts reflected in <span class="code-ref">BpeTokenizer</span>.</span>
+            <span class="research-link">arXiv:1508.07909</span>
+          </li>
+          <li>
+            <a class="research-title" href="https://arxiv.org/abs/2402.14905" target="_blank" rel="noopener noreferrer">MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases (Liu et al., 2024)</a>
+            <span class="research-role">Design context for compact sub-billion parameter language models on mobile hardware.</span>
+            <span class="research-link">arXiv:2402.14905</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="closing-band" id="repository" aria-labelledby="repo-title">
+      <div class="container">
+        <div class="closing-card">
+          <div>
+            <h2 class="closing-title" id="repo-title">Explore the complete source repository</h2>
+            <p class="closing-copy">Inspect the Flutter UI (<span class="code-ref">lib/</span>), Kotlin Android services and LiteRT-LM bridge (<span class="code-ref">android/</span>), automated tests (<span class="code-ref">test/</span>), isolated test editor (<span class="code-ref">test_apps/fake_ai_editor/</span>), and privacy matrix directly on GitHub.</p>
+            <p class="closing-honest-note">Repository status note: No separate top-level LICENSE file is included in the repository root yet (bundled external model weights carry Apache-2.0 metadata), and the root README remains the starter template alongside full technical docs inside <span class="code-ref">docs/</span>.</p>
+          </div>
+          <div class="closing-actions">
+            <a class="btn btn-cream" href="https://github.com/Suryansh7174/BASICs" target="_blank" rel="noopener noreferrer">
+              <span>View the GitHub repository</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7"></path>
+                <path d="M8 7h9v9"></path>
+              </svg>
+            </a>
+            <a class="btn btn-cream-outline" href="ACCESSIBILITY_AND_PRIVACY.md">Read Privacy &amp; Feasibility Matrix</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span>BASICs (Basic Assistant Stored Locally on Chipset)</span>
+        <span>Source repository: <a href="https://github.com/Suryansh7174/BASICs" target="_blank" rel="noopener noreferrer">github.com/Suryansh7174/BASICs</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

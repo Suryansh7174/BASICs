@@ -1,0 +1,1310 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-12-10T05:24:01.735Z",
+  "comp": ".impeccable/mocks/decision/assigned.png",
+  "warnings": [
+    "region schedule-panel: \"container\": true set in the regions file (the region-size refusal is overridden: one undivided element)"
+  ],
+  "uncoveredInkCells": [
+    "F0",
+    "H8",
+    "H9"
+  ],
+  "compSize": {
+    "width": 1344,
+    "height": 756
+  },
+  "aspect": 1.7778,
+  "orientation": "landscape",
+  "palette": [
+    {
+      "hex": "#f7efe0",
+      "coverage": 0.9069
+    },
+    {
+      "hex": "#2a4435",
+      "coverage": 0.0441
+    },
+    {
+      "hex": "#cccdbf",
+      "coverage": 0.0278
+    },
+    {
+      "hex": "#898e80",
+      "coverage": 0.0123
+    },
+    {
+      "hex": "#a8ada5",
+      "coverage": 0.0089
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.0556,
+      "strength": 0.3533
+    },
+    {
+      "y": 0.1111,
+      "strength": 0.4002
+    },
+    {
+      "y": 0.25,
+      "strength": 0.455
+    },
+    {
+      "y": 0.2778,
+      "strength": 0.2885
+    },
+    {
+      "y": 0.3333,
+      "strength": 0.3464
+    },
+    {
+      "y": 0.375,
+      "strength": 0.3062
+    },
+    {
+      "y": 0.4028,
+      "strength": 0.2412
+    },
+    {
+      "y": 0.4583,
+      "strength": 0.243
+    },
+    {
+      "y": 0.5278,
+      "strength": 0.3249
+    },
+    {
+      "y": 0.5972,
+      "strength": 0.4199
+    },
+    {
+      "y": 0.6389,
+      "strength": 0.2762
+    },
+    {
+      "y": 0.75,
+      "strength": 0.2169
+    },
+    {
+      "y": 0.8056,
+      "strength": 0.4772
+    },
+    {
+      "y": 0.9028,
+      "strength": 0.3312
+    }
+  ],
+  "regions": [
+    {
+      "id": "paper-texture",
+      "kind": "texture",
+      "note": "warm uncoated cream paper texture sample",
+      "grid": null,
+      "box": {
+        "x": 0.1637,
+        "y": 0.0317,
+        "w": 0.1042,
+        "h": 0.0899
+      },
+      "px": {
+        "x": 220,
+        "y": 24,
+        "w": 140,
+        "h": 68
+      },
+      "aspect": 2.0588,
+      "palette": [
+        {
+          "hex": "#f8e8d8",
+          "coverage": 1
+        }
+      ],
+      "detail": {
+        "energy": 0.5382
+      },
+      "medium": "raster",
+      "plate": "assets/plates/paper-texture.png",
+      "text": null
+    },
+    {
+      "id": "brand-wordmark",
+      "kind": "text",
+      "note": "BASICs condensed forest-green brand wordmark",
+      "grid": null,
+      "box": {
+        "x": 0.0372,
+        "y": 0.0476,
+        "w": 0.0997,
+        "h": 0.0635
+      },
+      "px": {
+        "x": 50,
+        "y": 36,
+        "w": 134,
+        "h": 48
+      },
+      "aspect": 2.7917,
+      "palette": [
+        {
+          "hex": "#f5e9d8",
+          "coverage": 0.7251
+        },
+        {
+          "hex": "#294131",
+          "coverage": 0.2272
+        },
+        {
+          "hex": "#768271",
+          "coverage": 0.021
+        },
+        {
+          "hex": "#a3ac9c",
+          "coverage": 0.0182
+        },
+        {
+          "hex": "#586353",
+          "coverage": 0.0084
+        }
+      ],
+      "detail": {
+        "energy": 24.2199
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 6,
+          "capHeightPx": 29.5,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5424,
+          "advTall": 0.5424,
+          "advX": 0.5085,
+          "gap": 0.0678,
+          "xRatio": 0.721,
+          "stemW": 0.193,
+          "contrast": 1.016,
+          "serif": null,
+          "densTall": 0.617,
+          "densX": 0.666,
+          "weight": 0.617
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "nav-links",
+      "kind": "chrome",
+      "note": "primary top navigation text links How it works Privacy Testing Research",
+      "grid": null,
+      "box": {
+        "x": 0.3006,
+        "y": 0.0529,
+        "w": 0.3244,
+        "h": 0.0503
+      },
+      "px": {
+        "x": 404,
+        "y": 40,
+        "w": 436,
+        "h": 38
+      },
+      "aspect": 11.4737,
+      "palette": [
+        {
+          "hex": "#f7e9d9",
+          "coverage": 0.9206
+        },
+        {
+          "hex": "#100d0a",
+          "coverage": 0.0336
+        },
+        {
+          "hex": "#3f3e2e",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#7f7e70",
+          "coverage": 0.0186
+        },
+        {
+          "hex": "#aca79b",
+          "coverage": 0.0085
+        }
+      ],
+      "detail": {
+        "energy": 33.9904
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "nav-cta",
+      "kind": "control",
+      "note": "forest green pill button View the GitHub repository",
+      "grid": null,
+      "box": {
+        "x": 0.7619,
+        "y": 0.045,
+        "w": 0.1949,
+        "h": 0.0688
+      },
+      "px": {
+        "x": 1024,
+        "y": 34,
+        "w": 262,
+        "h": 52
+      },
+      "aspect": 5.0385,
+      "palette": [
+        {
+          "hex": "#2a4737",
+          "coverage": 0.6157
+        },
+        {
+          "hex": "#f5ebdb",
+          "coverage": 0.2984
+        },
+        {
+          "hex": "#8b9b8b",
+          "coverage": 0.0638
+        },
+        {
+          "hex": "#5c6c59",
+          "coverage": 0.0139
+        },
+        {
+          "hex": "#bdc8b8",
+          "coverage": 0.0082
+        }
+      ],
+      "detail": {
+        "energy": 45.5841
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "header-rule",
+      "kind": "chrome",
+      "note": "single-pixel forest ink hairline divider below header",
+      "grid": null,
+      "box": {
+        "x": 0.0432,
+        "y": 0.1415,
+        "w": 0.9137,
+        "h": 0.0079
+      },
+      "px": {
+        "x": 58,
+        "y": 107,
+        "w": 1228,
+        "h": 6
+      },
+      "aspect": 204.6667,
+      "palette": [
+        {
+          "hex": "#f8e8d8",
+          "coverage": 0.5073
+        },
+        {
+          "hex": "#888878",
+          "coverage": 0.4927
+        }
+      ],
+      "detail": {
+        "energy": 27.5318
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "hero-headline",
+      "kind": "text",
+      "note": "display headline BASICS A Local-First Assistant to Save Data-Center Water and Build Everyday Skills",
+      "grid": null,
+      "box": {
+        "x": 0.0417,
+        "y": 0.2302,
+        "w": 0.4286,
+        "h": 0.2354
+      },
+      "px": {
+        "x": 56,
+        "y": 174,
+        "w": 576,
+        "h": 178
+      },
+      "aspect": 3.236,
+      "palette": [
+        {
+          "hex": "#f6e9d9",
+          "coverage": 0.7423
+        },
+        {
+          "hex": "#2b4435",
+          "coverage": 0.2092
+        },
+        {
+          "hex": "#969f8f",
+          "coverage": 0.0302
+        },
+        {
+          "hex": "#636d5c",
+          "coverage": 0.0136
+        },
+        {
+          "hex": "#bdcdbd",
+          "coverage": 0.0046
+        }
+      ],
+      "detail": {
+        "energy": 66.7051
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 72,
+          "capHeightPx": 35.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5352,
+          "advTall": 0.5088,
+          "advX": 0.5389,
+          "gap": 0.0845,
+          "xRatio": 0.7324,
+          "stemW": 0.196,
+          "contrast": 1.1076,
+          "serif": 0.8178,
+          "densTall": 0.651,
+          "densX": 0.7336,
+          "weight": 0.651
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold",
+        "chosen": {
+          "family": "Barlow Condensed",
+          "weight": 700,
+          "fontSizePx": 50,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 72,
+            "capHeightPx": 34.5,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.5507,
+            "advTall": 0.5217,
+            "advX": 0.5507,
+            "gap": 0.087,
+            "xRatio": 0.7246,
+            "stemW": 0.2066,
+            "contrast": 1.1524,
+            "serif": 0.9769,
+            "densTall": 0.662,
+            "densX": 0.7521,
+            "weight": 0.662
+          },
+          "stamp": "45c10f49bec9"
+        }
+      }
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "note": "body summary A phone-based assistant that routes everyday tasks through local rules offline study cards and an on-device model",
+      "grid": null,
+      "box": {
+        "x": 0.0417,
+        "y": 0.4762,
+        "w": 0.4286,
+        "h": 0.0926
+      },
+      "px": {
+        "x": 56,
+        "y": 360,
+        "w": 576,
+        "h": 70
+      },
+      "aspect": 8.2286,
+      "palette": [
+        {
+          "hex": "#f6e9d9",
+          "coverage": 0.8855
+        },
+        {
+          "hex": "#0c0b09",
+          "coverage": 0.0511
+        },
+        {
+          "hex": "#aaa99f",
+          "coverage": 0.0226
+        },
+        {
+          "hex": "#716f65",
+          "coverage": 0.022
+        },
+        {
+          "hex": "#39372c",
+          "coverage": 0.0187
+        }
+      ],
+      "detail": {
+        "energy": 54.1263
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 96,
+          "capHeightPx": 15.3,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5512,
+          "advTall": 0.3973,
+          "advX": 0.5628,
+          "gap": 0.0973,
+          "xRatio": 0.7211,
+          "stemW": 0.1479,
+          "contrast": 1.0416,
+          "serif": 0.6063,
+          "densTall": 0.499,
+          "densX": 0.5734,
+          "weight": 0.499
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium",
+        "chosen": {
+          "family": "Atkinson Hyperlegible",
+          "weight": 400,
+          "fontSizePx": 21,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 97,
+            "capHeightPx": 15.1,
+            "inkIsDark": true,
+            "allCaps": false,
+            "advance": 0.5946,
+            "advTall": 0.3633,
+            "advX": 0.5946,
+            "gap": 0.0991,
+            "xRatio": 0.7167,
+            "stemW": 0.152,
+            "contrast": 1.0436,
+            "serif": 0.7872,
+            "densTall": 0.514,
+            "densX": 0.5503,
+            "weight": 0.514
+          },
+          "stamp": "b6a372f91c0f"
+        }
+      }
+    },
+    {
+      "id": "hero-cta-primary",
+      "kind": "control",
+      "note": "primary forest green action button View the GitHub repository",
+      "grid": null,
+      "box": {
+        "x": 0.0417,
+        "y": 0.5873,
+        "w": 0.192,
+        "h": 0.0688
+      },
+      "px": {
+        "x": 56,
+        "y": 444,
+        "w": 258,
+        "h": 52
+      },
+      "aspect": 4.9615,
+      "palette": [
+        {
+          "hex": "#2a4737",
+          "coverage": 0.6265
+        },
+        {
+          "hex": "#f7eadb",
+          "coverage": 0.2243
+        },
+        {
+          "hex": "#b7bbab",
+          "coverage": 0.0639
+        },
+        {
+          "hex": "#e9f7db",
+          "coverage": 0.058
+        },
+        {
+          "hex": "#738273",
+          "coverage": 0.0274
+        }
+      ],
+      "detail": {
+        "energy": 43.4604
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "hero-cta-secondary",
+      "kind": "control",
+      "note": "outlined secondary button Explore how it works",
+      "grid": null,
+      "box": {
+        "x": 0.2396,
+        "y": 0.5873,
+        "w": 0.1548,
+        "h": 0.0688
+      },
+      "px": {
+        "x": 322,
+        "y": 444,
+        "w": 208,
+        "h": 52
+      },
+      "aspect": 4,
+      "palette": [
+        {
+          "hex": "#f7ebda",
+          "coverage": 0.8585
+        },
+        {
+          "hex": "#bdc9b6",
+          "coverage": 0.062
+        },
+        {
+          "hex": "#2f3828",
+          "coverage": 0.0318
+        },
+        {
+          "hex": "#8f9686",
+          "coverage": 0.0262
+        },
+        {
+          "hex": "#5e6957",
+          "coverage": 0.0215
+        }
+      ],
+      "detail": {
+        "energy": 37.1221
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "schedule-panel",
+      "kind": "chrome",
+      "note": "double-ruled cream exhibition placard frame for routing schedule",
+      "grid": null,
+      "container": true,
+      "box": {
+        "x": 0.5119,
+        "y": 0.2037,
+        "w": 0.4449,
+        "h": 0.4762
+      },
+      "px": {
+        "x": 688,
+        "y": 154,
+        "w": 598,
+        "h": 360
+      },
+      "aspect": 1.6611,
+      "palette": [
+        {
+          "hex": "#f6f5e7",
+          "coverage": 0.9178
+        },
+        {
+          "hex": "#c8c9c1",
+          "coverage": 0.0231
+        },
+        {
+          "hex": "#8e8f86",
+          "coverage": 0.0226
+        },
+        {
+          "hex": "#121210",
+          "coverage": 0.0211
+        },
+        {
+          "hex": "#303e2f",
+          "coverage": 0.0153
+        }
+      ],
+      "detail": {
+        "energy": 33.5684
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "schedule-title",
+      "kind": "text",
+      "note": "condensed title DETERMINISTIC ROUTING SCHEDULE",
+      "grid": null,
+      "parentId": "schedule-panel",
+      "box": {
+        "x": 0.5283,
+        "y": 0.2407,
+        "w": 0.2679,
+        "h": 0.0423
+      },
+      "px": {
+        "x": 710,
+        "y": 182,
+        "w": 360,
+        "h": 32
+      },
+      "aspect": 11.25,
+      "palette": [
+        {
+          "hex": "#f6f7e9",
+          "coverage": 0.6684
+        },
+        {
+          "hex": "#2e4133",
+          "coverage": 0.141
+        },
+        {
+          "hex": "#7f8c80",
+          "coverage": 0.1006
+        },
+        {
+          "hex": "#b6c1b4",
+          "coverage": 0.0518
+        },
+        {
+          "hex": "#526357",
+          "coverage": 0.0381
+        }
+      ],
+      "detail": {
+        "energy": 97.1188
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 29,
+          "capHeightPx": 18.5,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.5415,
+          "advTall": 0.5415,
+          "advX": null,
+          "gap": 0.1354,
+          "xRatio": null,
+          "stemW": 0.1726,
+          "contrast": 1.0592,
+          "serif": 1.3059,
+          "densTall": 0.639,
+          "densX": null,
+          "weight": 0.639
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "schedule-badges",
+      "kind": "chrome",
+      "note": "status tags Android 16 emulator tested and Experimental on physical phones",
+      "grid": null,
+      "parentId": "schedule-panel",
+      "box": {
+        "x": 0.5283,
+        "y": 0.2884,
+        "w": 0.3497,
+        "h": 0.037
+      },
+      "px": {
+        "x": 710,
+        "y": 218,
+        "w": 470,
+        "h": 28
+      },
+      "aspect": 16.7857,
+      "palette": [
+        {
+          "hex": "#e8efe0",
+          "coverage": 0.8535
+        },
+        {
+          "hex": "#6e7d70",
+          "coverage": 0.0637
+        },
+        {
+          "hex": "#b6c3b7",
+          "coverage": 0.042
+        },
+        {
+          "hex": "#3d4c42",
+          "coverage": 0.0331
+        },
+        {
+          "hex": "#959b9b",
+          "coverage": 0.0076
+        }
+      ],
+      "detail": {
+        "energy": 31.6695
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      }
+    },
+    {
+      "id": "schedule-rows",
+      "kind": "text",
+      "note": "four ruled rows mapping routing levels examples and outcomes",
+      "grid": null,
+      "parentId": "schedule-panel",
+      "box": {
+        "x": 0.5283,
+        "y": 0.3492,
+        "w": 0.4122,
+        "h": 0.2963
+      },
+      "px": {
+        "x": 710,
+        "y": 264,
+        "w": 554,
+        "h": 224
+      },
+      "aspect": 2.4732,
+      "palette": [
+        {
+          "hex": "#f7f7e9",
+          "coverage": 0.9119
+        },
+        {
+          "hex": "#11110f",
+          "coverage": 0.029
+        },
+        {
+          "hex": "#b5b4af",
+          "coverage": 0.0248
+        },
+        {
+          "hex": "#52524e",
+          "coverage": 0.0225
+        },
+        {
+          "hex": "#86857d",
+          "coverage": 0.0118
+        }
+      ],
+      "detail": {
+        "energy": 40.1809
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 8,
+          "glyphs": 300,
+          "capHeightPx": 11.8,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5532,
+          "advTall": 0.5397,
+          "advX": 0.5686,
+          "gap": 0.1131,
+          "xRatio": 0.7203,
+          "stemW": 0.1691,
+          "contrast": 1.0661,
+          "serif": 0.4827,
+          "densTall": 0.4813,
+          "densX": 0.5976,
+          "weight": 0.4813
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "bottom-band-rule",
+      "kind": "chrome",
+      "note": "horizontal archival hairline divider separating upper hero from four-tier strip",
+      "grid": null,
+      "box": {
+        "x": 0,
+        "y": 0.7302,
+        "w": 1,
+        "h": 0.0132
+      },
+      "px": {
+        "x": 0,
+        "y": 552,
+        "w": 1344,
+        "h": 10
+      },
+      "aspect": 134.4,
+      "palette": [
+        {
+          "hex": "#f8eddd",
+          "coverage": 0.75
+        },
+        {
+          "hex": "#888a79",
+          "coverage": 0.25
+        }
+      ],
+      "detail": {
+        "energy": 13.2669
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": true
+      }
+    },
+    {
+      "id": "step-level-1",
+      "kind": "text",
+      "note": "tier 01 rules specimen step card",
+      "grid": null,
+      "reviewGroup": "tier-step-cards",
+      "box": {
+        "x": 0.0417,
+        "y": 0.7751,
+        "w": 0.1592,
+        "h": 0.1878
+      },
+      "px": {
+        "x": 56,
+        "y": 586,
+        "w": 214,
+        "h": 142
+      },
+      "aspect": 1.507,
+      "palette": [
+        {
+          "hex": "#f7f7e8",
+          "coverage": 0.9125
+        },
+        {
+          "hex": "#c2c5bd",
+          "coverage": 0.0357
+        },
+        {
+          "hex": "#80827a",
+          "coverage": 0.0255
+        },
+        {
+          "hex": "#131310",
+          "coverage": 0.0155
+        },
+        {
+          "hex": "#4c4e4a",
+          "coverage": 0.0108
+        }
+      ],
+      "detail": {
+        "energy": 25.3461
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 49,
+          "capHeightPx": 10.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5698,
+          "advTall": 0.1977,
+          "advX": 0.5915,
+          "gap": 0.0968,
+          "xRatio": 0.7423,
+          "stemW": 0.1856,
+          "contrast": 1.1038,
+          "serif": 0.6209,
+          "densTall": 0.7224,
+          "densX": 0.5927,
+          "weight": 0.7224
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "step-level-2",
+      "kind": "text",
+      "note": "tier 02 offline study cards specimen step card",
+      "grid": null,
+      "reviewGroup": "tier-step-cards",
+      "box": {
+        "x": 0.2217,
+        "y": 0.7751,
+        "w": 0.1607,
+        "h": 0.1878
+      },
+      "px": {
+        "x": 298,
+        "y": 586,
+        "w": 216,
+        "h": 142
+      },
+      "aspect": 1.5211,
+      "palette": [
+        {
+          "hex": "#f7f7e8",
+          "coverage": 0.9029
+        },
+        {
+          "hex": "#c3c7bd",
+          "coverage": 0.0368
+        },
+        {
+          "hex": "#9d9f97",
+          "coverage": 0.0205
+        },
+        {
+          "hex": "#38392e",
+          "coverage": 0.0199
+        },
+        {
+          "hex": "#151412",
+          "coverage": 0.0199
+        }
+      ],
+      "detail": {
+        "energy": 31.5658
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 52,
+          "capHeightPx": 10.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5484,
+          "advTall": 0.1971,
+          "advX": 0.5913,
+          "gap": 0.0968,
+          "xRatio": 0.7197,
+          "stemW": 0.1739,
+          "contrast": 1.0369,
+          "serif": 0.5743,
+          "densTall": 0.7184,
+          "densX": 0.6007,
+          "weight": 0.7184
+        },
+        "widthClass": "normal",
+        "weightClass": "black"
+      }
+    },
+    {
+      "id": "step-level-3",
+      "kind": "text",
+      "note": "tier 03 Qwen3-0.6B specimen step card",
+      "grid": null,
+      "reviewGroup": "tier-step-cards",
+      "box": {
+        "x": 0.4033,
+        "y": 0.7751,
+        "w": 0.1607,
+        "h": 0.1878
+      },
+      "px": {
+        "x": 542,
+        "y": 586,
+        "w": 216,
+        "h": 142
+      },
+      "aspect": 1.5211,
+      "palette": [
+        {
+          "hex": "#f7f7e8",
+          "coverage": 0.9182
+        },
+        {
+          "hex": "#bebcb8",
+          "coverage": 0.025
+        },
+        {
+          "hex": "#7e7f78",
+          "coverage": 0.023
+        },
+        {
+          "hex": "#373831",
+          "coverage": 0.0209
+        },
+        {
+          "hex": "#11100d",
+          "coverage": 0.0128
+        }
+      ],
+      "detail": {
+        "energy": 27.6027
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 2,
+          "glyphs": 37,
+          "capHeightPx": 10.3,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5817,
+          "advTall": 0.6025,
+          "advX": 0.5708,
+          "gap": 0.0658,
+          "xRatio": 0.7413,
+          "stemW": 0.1753,
+          "contrast": 1.065,
+          "serif": 0.6119,
+          "densTall": 0.5274,
+          "densX": 0.5748,
+          "weight": 0.5274
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    },
+    {
+      "id": "step-refusal",
+      "kind": "text",
+      "note": "tier 04 honest refusal specimen step card",
+      "grid": null,
+      "reviewGroup": "tier-step-cards",
+      "box": {
+        "x": 0.5848,
+        "y": 0.7751,
+        "w": 0.1607,
+        "h": 0.1878
+      },
+      "px": {
+        "x": 786,
+        "y": 586,
+        "w": 216,
+        "h": 142
+      },
+      "aspect": 1.5211,
+      "palette": [
+        {
+          "hex": "#f7f7e8",
+          "coverage": 0.9163
+        },
+        {
+          "hex": "#c1c2bc",
+          "coverage": 0.0258
+        },
+        {
+          "hex": "#706f69",
+          "coverage": 0.0244
+        },
+        {
+          "hex": "#373732",
+          "coverage": 0.0208
+        },
+        {
+          "hex": "#95988a",
+          "coverage": 0.0126
+        }
+      ],
+      "detail": {
+        "energy": 29.1266
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 3,
+          "glyphs": 60,
+          "capHeightPx": 10.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5937,
+          "advTall": 0.4948,
+          "advX": 0.5937,
+          "gap": 0.066,
+          "xRatio": 0.7249,
+          "stemW": 0.1774,
+          "contrast": 1.0741,
+          "serif": 0.4421,
+          "densTall": 0.5635,
+          "densX": 0.5955,
+          "weight": 0.5635
+        },
+        "widthClass": "normal",
+        "weightClass": "bold"
+      }
+    },
+    {
+      "id": "water-citation-card",
+      "kind": "text",
+      "note": "framed cloud cooling water research citation box (~500 mL Li et al. 2023)",
+      "grid": null,
+      "box": {
+        "x": 0.7545,
+        "y": 0.7751,
+        "w": 0.2039,
+        "h": 0.1878
+      },
+      "px": {
+        "x": 1014,
+        "y": 586,
+        "w": 274,
+        "h": 142
+      },
+      "aspect": 1.9296,
+      "palette": [
+        {
+          "hex": "#f6f6e8",
+          "coverage": 0.8559
+        },
+        {
+          "hex": "#b2b8ad",
+          "coverage": 0.065
+        },
+        {
+          "hex": "#2a3426",
+          "coverage": 0.0292
+        },
+        {
+          "hex": "#7f8276",
+          "coverage": 0.0276
+        },
+        {
+          "hex": "#565852",
+          "coverage": 0.0223
+        }
+      ],
+      "detail": {
+        "energy": 51.3531
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": false,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 4,
+          "glyphs": 114,
+          "capHeightPx": 11.2,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5708,
+          "advTall": 0.5449,
+          "advX": 0.5788,
+          "gap": 0.0957,
+          "xRatio": 0.7575,
+          "stemW": 0.1783,
+          "contrast": 1.0114,
+          "serif": 0.8108,
+          "densTall": 0.6041,
+          "densX": 0.5785,
+          "weight": 0.6041
+        },
+        "widthClass": "condensed",
+        "weightClass": "bold"
+      }
+    }
+  ],
+  "compSha256": "9d2c5750b795abd25d8ced4543ec794c3b9e1f27cb0b835f0bfbbef56ca44601",
+  "regionsSource": {
+    "path": ".impeccable/build/regions.json",
+    "sha256": "53a47fa9af59a20a77071dce240497e713957f0cd72f378045ee206b00f09cb6"
+  }
+}

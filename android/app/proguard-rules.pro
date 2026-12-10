@@ -1,0 +1,4 @@
+-keep class com.kvs.basics.basics_app.** { *; }
+-keep class com.google.ai.edge.litertlm.** { *; }
+-dontwarn com.google.ai.edge.litertlm.**
+-keepattributes Signature,InnerClasses,EnclosingMethod,*Annotation*

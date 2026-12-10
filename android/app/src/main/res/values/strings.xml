@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Optional AI-app suggestions: notices your focused draft only in AI apps you choose, evaluates whether BASICs can answer locally on your phone, and offers a suggestion before you send. Never watches other apps or stores prompts.</string>
+</resources>

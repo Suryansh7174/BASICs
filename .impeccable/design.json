@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T06:18:00Z",
+  "title": "Design System: BASICs",
+  "extensions": {
+    "colorMeta": {
+      "forest-primary": {
+        "role": "primary",
+        "displayName": "Deep Forest Green",
+        "canonical": "#2A4638",
+        "tonalRamp": ["#0D1712", "#16261E", "#1D3328", "#2A4638", "#3A5748", "#587566", "#8BA794", "#DCE5DC"]
+      },
+      "forest-deep": {
+        "role": "primary",
+        "displayName": "Pressed Forest Deep",
+        "canonical": "#1D3328",
+        "tonalRamp": ["#0B140F", "#122119", "#1D3328", "#2A4638", "#3A5748", "#587566", "#8BA794", "#DCE5DC"]
+      },
+      "moss-secondary": {
+        "role": "primary",
+        "displayName": "Moss Ink Secondary",
+        "canonical": "#3A5748",
+        "tonalRamp": ["#0D1712", "#1D3328", "#2A4638", "#3A5748", "#526E5F", "#748F81", "#A3B9AD", "#DCE5DC"]
+      },
+      "cream-rag": {
+        "role": "neutral",
+        "displayName": "Uncoated Cream Rag",
+        "canonical": "#F2EBD8",
+        "tonalRamp": ["#3B3629", "#5C5442", "#7E745F", "#A1967D", "#C4B99F", "#E0D7C1", "#F2EBD8", "#FAF6EB"]
+      },
+      "placard-paper": {
+        "role": "neutral",
+        "displayName": "Placard Cream Paper",
+        "canonical": "#FAF6EB",
+        "tonalRamp": ["#3B3629", "#5C5442", "#847B66", "#ABA18B", "#CCC2AC", "#E7DFCB", "#F2EBD8", "#FAF6EB"]
+      },
+      "tint-paper": {
+        "role": "neutral",
+        "displayName": "Recessed Paper Tint",
+        "canonical": "#E7DFCB",
+        "tonalRamp": ["#2D291F", "#4E4737", "#736954", "#988D74", "#BFB59B", "#DDD3BA", "#E7DFCB", "#FAF6EB"]
+      },
+      "hairline-rule": {
+        "role": "neutral",
+        "displayName": "Archival Hairline Rule",
+        "canonical": "#D2C8B0",
+        "tonalRamp": ["#2D291F", "#4E4737", "#6E6551", "#938871", "#B5AA92", "#D2C8B0", "#E7DFCB", "#FAF6EB"]
+      },
+      "bracket-rule": {
+        "role": "neutral",
+        "displayName": "Specimen Bracket Rule",
+        "canonical": "#9DA396",
+        "tonalRamp": ["#1F211E", "#383C34", "#555A50", "#767C70", "#9DA396", "#B9BEB3", "#D7DCD2", "#EFF2EC"]
+      },
+      "warn-bg": {
+        "role": "neutral",
+        "displayName": "Experimental Amber Wash",
+        "canonical": "#F6E3C4",
+        "tonalRamp": ["#3D1F00", "#5E3000", "#753B00", "#9C5A16", "#C4965C", "#DFBE8E", "#F6E3C4", "#FCF2E1"]
+      },
+      "plate-white": {
+        "role": "neutral",
+        "displayName": "Diagram Paper White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": ["#3B3B3B", "#5E5E5E", "#808080", "#A3A3A3", "#C4C4C4", "#E0E0E0", "#F2F2F2", "#FFFFFF"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline (h1) set balanced across three desktop lines." },
+      "headline": { "displayName": "Headline", "purpose": "Section landmarks (h2)." },
+      "title": { "displayName": "Title", "purpose": "Uppercase condensed placard headings and sub-panel titles." },
+      "body": { "displayName": "Body", "purpose": "Atkinson Hyperlegible prose capped around 58ch measure." },
+      "label": { "displayName": "Label", "purpose": "Navigation links, buttons, chips, status badges, and table headers." },
+      "mono": { "displayName": "Monospace", "purpose": "Inline code classes, package names, and query expression literals." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "hover-fast", "value": "160ms ease", "purpose": "Primary/secondary button color shifts and hairline underlines." },
+      { "name": "disclosure-spin", "value": "180ms ease", "purpose": "Rotates template summary chevron 180deg when expanded." },
+      { "name": "route-reveal", "value": "220ms cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Calm opacity/translate update inside the sample query walkthrough output." }
+    ],
+    "breakpoints": [
+      { "name": "strip-stack", "value": "1100px" },
+      { "name": "nav-collapse", "value": "960px" },
+      { "name": "callout-stack", "value": "780px" },
+      { "name": "table-stack", "value": "680px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main GitHub repository CTA used in navigation, hero, and mobile drawer.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#repository\"><span>View the GitHub repository</span><svg viewBox=\"0 0 24 24\" width=\"17\" height=\"17\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17L17 7\"/><path d=\"M8 7h9v9\"/></svg></a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 20px; font-family: \"Atkinson Hyperlegible\", system-ui, sans-serif; font-size: 0.98rem; font-weight: 700; line-height: 1.2; text-decoration: none; border-radius: 999px; border: 1px solid #2A4638; cursor: pointer; transition: background-color 160ms ease, color 160ms ease; } .ds-btn-primary { background-color: #2A4638; color: #F2EBD8; } .ds-btn-primary:hover { background-color: #1D3328; color: #FAF6EB; border-color: #1D3328; } .ds-btn-primary:focus-visible { outline: 2px solid #2A4638; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "In-page exploration trigger alongside the primary hero CTA.",
+      "html": "<a class=\"ds-btn-sec\" href=\"#approach\">Explore how it works</a>",
+      "css": ".ds-btn-sec { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; font-family: \"Atkinson Hyperlegible\", system-ui, sans-serif; font-size: 0.98rem; font-weight: 700; text-decoration: none; border-radius: 999px; background-color: #FAF6EB; color: #2A4638; border: 1px solid #3A5748; transition: background-color 160ms ease, color 160ms ease; } .ds-btn-sec:hover { background-color: #E7DFCB; color: #1D3328; border-color: #2A4638; } .ds-btn-sec:focus-visible { outline: 2px solid #2A4638; outline-offset: 3px; }"
+    },
+    {
+      "name": "Query Walkthrough Chip",
+      "kind": "chip",
+      "refersTo": "chip-query",
+      "description": "Interactive sample prompt selector driving the BasicsRouter walkthrough panel.",
+      "html": "<div style=\"display:flex;gap:8px;flex-wrap:wrap\"><button type=\"button\" class=\"ds-chip\" aria-pressed=\"true\">25 * 4</button><button type=\"button\" class=\"ds-chip\" aria-pressed=\"false\">15 km to m</button></div>",
+      "css": ".ds-chip { min-height: 44px; padding: 8px 14px; font-family: \"Atkinson Hyperlegible\", system-ui, sans-serif; font-size: 0.92rem; font-weight: 700; color: #2A4638; background-color: #FAF6EB; border: 1px solid #9DA396; border-radius: 999px; cursor: pointer; transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease; } .ds-chip:hover { background-color: #E7DFCB; border-color: #2A4638; } .ds-chip[aria-pressed=\"true\"] { background-color: #2A4638; color: #F2EBD8; border-color: #2A4638; } .ds-chip:focus-visible { outline: 2px solid #2A4638; outline-offset: 3px; }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "description": "Strictly separates Android 16 emulator passes from experimental untested hardware and commercial apps.",
+      "html": "<div style=\"display:flex;gap:8px;flex-wrap:wrap\"><span class=\"ds-tag ds-tag-ok\">Android 16 emulator tested</span><span class=\"ds-tag ds-tag-exp\">Physical ARM64: Experimental</span></div>",
+      "css": ".ds-tag { display: inline-flex; align-items: center; padding: 4px 10px; font-family: \"Atkinson Hyperlegible\", system-ui, sans-serif; font-size: 0.82rem; font-weight: 700; line-height: 1.3; border-radius: 4px; border: 1px solid transparent; white-space: nowrap; } .ds-tag-ok { background-color: #DCE5DC; border-color: #8BA794; color: #1D3328; } .ds-tag-exp { background-color: #F6E3C4; border-color: #C4965C; color: #753B00; }"
+    },
+    {
+      "name": "Specimen Placard Card",
+      "kind": "card",
+      "refersTo": "placard-card",
+      "description": "Double-ruled museum schedule ledger with uppercase Barlow Condensed heading.",
+      "html": "<aside class=\"ds-placard\"><h3 class=\"ds-placard-title\">Deterministic Routing Schedule</h3><p class=\"ds-placard-row\"><strong>Level 1 (&lt; 5 ms rules):</strong> Arithmetic (<code>25 * 4</code>), conversions, local dates.</p></aside>",
+      "css": ".ds-placard { background-color: #FAF6EB; border: 1px solid #9DA396; outline: 1px solid #D2C8B0; outline-offset: -7px; padding: 22px 24px; color: #1F3229; } .ds-placard-title { margin: 0 0 12px; font-family: \"Barlow Condensed\", sans-serif; font-weight: 700; font-size: 1.45rem; letter-spacing: 0.025em; text-transform: uppercase; color: #2A4638; } .ds-placard-row { margin: 0; padding-top: 10px; border-top: 1px solid #D2C8B0; font-size: 0.94rem; line-height: 1.45; }"
+    },
+    {
+      "name": "Open-Bracket Step Frame",
+      "kind": "custom",
+      "description": "Borderless CSS L-bracket specimen cell used for the four-stage opening sequence strip.",
+      "html": "<div class=\"ds-step\"><div class=\"ds-step-top\">Level 1: Rules</div><p class=\"ds-step-copy\">Exact math, units, clock time, and saved facts resolve without neural weights.</p></div>",
+      "css": ".ds-step { position: relative; padding: 14px 16px; color: #1F3229; } .ds-step::before, .ds-step::after, .ds-step-top::before, .ds-step-top::after { content: \"\"; position: absolute; width: 14px; height: 14px; pointer-events: none; } .ds-step::before { top: 0; left: 0; border-top: 1px solid #9DA396; border-left: 1px solid #9DA396; } .ds-step::after { bottom: 0; right: 0; border-bottom: 1px solid #9DA396; border-right: 1px solid #9DA396; } .ds-step-top { padding-bottom: 8px; margin-bottom: 8px; border-bottom: 1px solid #D2C8B0; font-weight: 700; color: #2A4638; } .ds-step-top::before { top: 0; right: 0; border-top: 1px solid #9DA396; border-right: 1px solid #9DA396; } .ds-step-top::after { bottom: 0; left: 0; border-bottom: 1px solid #9DA396; border-left: 1px solid #9DA396; } .ds-step-copy { margin: 0; font-size: 0.88rem; line-height: 1.42; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Science Museum Wall & Specimen Folio",
+    "overview": "The BASICs web documentation treats software architecture like a daylight museum exhibit: crisp forest-green condensed headlines, accessible readable humanist body prose, warm uncoated rag paper, and double-ruled specification ledgers that keep verified phone behavior visibly separated from experimental territory.\n\nEvery element resists inflated SaaS marketing tricks. Sections step along calm horizontal dividers rather than floating shadow boxes, tables align numbers with tabular metrics, and external environmental estimates always carry source attributions beside the claims they inform.",
+    "keyCharacteristics": [
+      "Daylight museum paper field (#F2EBD8 cream rag paired with #FAF6EB inset placards and docs/assets/plates/paper-texture.png).",
+      "Single primary forest green accent (#2A4638) across headers, primary pills, links, and closing band, paired with strict semantic sage (#DCE5DC) vs. amber (#F6E3C4) verification status tags.",
+      "Flat, shadow-free surfaces where hierarchy comes from scale, 1px archival hairline rules, open-sided specimen corner brackets, and tonal paper shifts.",
+      "Condensed grotesque headings paired with Atkinson Hyperlegible body prose capped around 58ch to keep rendered line widths comfortable."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Tone Status Rule",
+        "body": "Sage badges belong strictly to observed passing checks (flutter test, Android 16 emulator runs). Experimental or physical-device-untested items always receive amber notices so readers never confuse estimates or untested packages with verified results.",
+        "section": "colors"
+      },
+      {
+        "name": "The Unbroken Hyphen Rule",
+        "body": "Compound project terms (Data-Center, GPT-3) use non-breaking hyphens where appropriate inside tight headlines and stat figures so display titles never strand dangling single tokens across lines.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Archival Rule",
+        "body": "Never add box-shadow blur rings or floating card lift animations; indicate hover and focus via crisp color inversion, hairline underlines, or high-contrast 2px outlines (outline-offset: 3px).",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every text measure constrained around 48ch-58ch (<= 80 rendered characters) using text-wrap: pretty on paragraphs and text-wrap: balance on headings.",
+      "Do pair offline mechanisms with their exact source class names (BasicsRouter, Bm25Retriever, SemanticIntentRouter) and separate observed emulator runs from untested physical ARM64 targets.",
+      "Do preserve keyboard focus visibility, 44px control heights, and @media (prefers-reduced-motion: reduce) fallbacks."
+    ],
+    "donts": [
+      "Don't add box shadows, nested bordered cards inside interactive panels, hero metric counters claiming unmeasured water saved, or cream pill .code-ref tags inside the dark #2A4638 closing section.",
+      "Don't invent placeholder screenshots of physical phones, commercial license claims absent from the repo root, or unverified third-party AI app promises.",
+      "Don't add A · B · C bullet separators or uppercase eyebrow labels above main section headings."
+    ]
+  }
+}

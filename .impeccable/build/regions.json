@@ -1,0 +1,127 @@
+{
+  "allowUncovered": true,
+  "regions": [
+    {
+      "id": "paper-texture",
+      "kind": "texture",
+      "pixelBox": { "x": 220, "y": 24, "w": 140, "h": 68 },
+      "note": "warm uncoated cream paper texture sample"
+    },
+    {
+      "id": "brand-wordmark",
+      "kind": "text",
+      "pixelBox": { "x": 50, "y": 36, "w": 134, "h": 48 },
+      "note": "BASICs condensed forest-green brand wordmark"
+    },
+    {
+      "id": "nav-links",
+      "kind": "chrome",
+      "pixelBox": { "x": 404, "y": 40, "w": 436, "h": 38 },
+      "note": "primary top navigation text links How it works Privacy Testing Research"
+    },
+    {
+      "id": "nav-cta",
+      "kind": "control",
+      "pixelBox": { "x": 1024, "y": 34, "w": 262, "h": 52 },
+      "note": "forest green pill button View the GitHub repository"
+    },
+    {
+      "id": "header-rule",
+      "kind": "chrome",
+      "pixelBox": { "x": 58, "y": 107, "w": 1228, "h": 6 },
+      "note": "single-pixel forest ink hairline divider below header"
+    },
+    {
+      "id": "hero-headline",
+      "kind": "text",
+      "pixelBox": { "x": 56, "y": 174, "w": 576, "h": 178 },
+      "note": "display headline BASICS A Local-First Assistant to Save Data-Center Water and Build Everyday Skills"
+    },
+    {
+      "id": "hero-subcopy",
+      "kind": "text",
+      "pixelBox": { "x": 56, "y": 360, "w": 576, "h": 70 },
+      "note": "body summary A phone-based assistant that routes everyday tasks through local rules offline study cards and an on-device model"
+    },
+    {
+      "id": "hero-cta-primary",
+      "kind": "control",
+      "pixelBox": { "x": 56, "y": 444, "w": 258, "h": 52 },
+      "note": "primary forest green action button View the GitHub repository"
+    },
+    {
+      "id": "hero-cta-secondary",
+      "kind": "control",
+      "pixelBox": { "x": 322, "y": 444, "w": 208, "h": 52 },
+      "note": "outlined secondary button Explore how it works"
+    },
+    {
+      "id": "schedule-panel",
+      "kind": "chrome",
+      "container": true,
+      "pixelBox": { "x": 688, "y": 154, "w": 598, "h": 360 },
+      "note": "double-ruled cream exhibition placard frame for routing schedule"
+    },
+    {
+      "id": "schedule-title",
+      "kind": "text",
+      "parentId": "schedule-panel",
+      "pixelBox": { "x": 710, "y": 182, "w": 360, "h": 32 },
+      "note": "condensed title DETERMINISTIC ROUTING SCHEDULE"
+    },
+    {
+      "id": "schedule-badges",
+      "kind": "chrome",
+      "parentId": "schedule-panel",
+      "pixelBox": { "x": 710, "y": 218, "w": 470, "h": 28 },
+      "note": "status tags Android 16 emulator tested and Experimental on physical phones"
+    },
+    {
+      "id": "schedule-rows",
+      "kind": "text",
+      "parentId": "schedule-panel",
+      "pixelBox": { "x": 710, "y": 264, "w": 554, "h": 224 },
+      "note": "four ruled rows mapping routing levels examples and outcomes"
+    },
+    {
+      "id": "bottom-band-rule",
+      "kind": "chrome",
+      "pixelBox": { "x": 0, "y": 552, "w": 1344, "h": 10 },
+      "note": "horizontal archival hairline divider separating upper hero from four-tier strip"
+    },
+    {
+      "id": "step-level-1",
+      "kind": "text",
+      "reviewGroup": "tier-step-cards",
+      "pixelBox": { "x": 56, "y": 586, "w": 214, "h": 142 },
+      "note": "tier 01 rules specimen step card"
+    },
+    {
+      "id": "step-level-2",
+      "kind": "text",
+      "reviewGroup": "tier-step-cards",
+      "pixelBox": { "x": 298, "y": 586, "w": 216, "h": 142 },
+      "note": "tier 02 offline study cards specimen step card"
+    },
+    {
+      "id": "step-level-3",
+      "kind": "text",
+      "reviewGroup": "tier-step-cards",
+      "pixelBox": { "x": 542, "y": 586, "w": 216, "h": 142 },
+      "note": "tier 03 Qwen3-0.6B specimen step card"
+    },
+    {
+      "id": "step-refusal",
+      "kind": "text",
+      "reviewGroup": "tier-step-cards",
+      "pixelBox": { "x": 786, "y": 586, "w": 216, "h": 142 },
+      "note": "tier 04 honest refusal specimen step card"
+    },
+    {
+      "id": "water-citation-card",
+      "kind": "text",
+      "pixelBox": { "x": 1014, "y": 586, "w": 274, "h": 142 },
+      "note": "framed cloud cooling water research citation box (~500 mL Li et al. 2023)"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Copy to android/key.properties (gitignored) OR set BASICS_KEYSTORE_* env vars.
+# Never commit android/key.properties or any .jks/.keystore file to source control.
+storeFile=C:/path/to/your/basics-upload.jks
+storePassword=CHANGE_ME
+keyAlias=upload
+keyPassword=CHANGE_ME

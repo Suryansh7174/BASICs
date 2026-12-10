@@ -1,0 +1,237 @@
+{
+  "title": "Choose the visual world for BASICs website",
+  "question": "Pick the visual direction that best communicates how BASICs works to students, teachers, judges, and developers.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "Science Museum Wall & Specimen Folio",
+      "kicker": "THE ROLL",
+      "lineage": "Public science museum wall placards & archival botanical ledgers",
+      "thesis": "Treat the three routing tiers like mounted exhibition plates on cream rag paper with crisp forest ink and zero cloud hype.",
+      "palette": [
+        "#2A4638",
+        "#F2EBD8",
+        "#FAF6EB",
+        "#3A5748",
+        "#DCE5DC"
+      ],
+      "materials": [
+        "warm museum placard paper",
+        "1px archival rule lines",
+        "mounted technical diagrams"
+      ],
+      "viewport": "Wide forest masthead and Barlow Condensed title anchoring two clear actions ('View the GitHub repository', 'Explore how it works') above a crisp ruled summary of the three local routing tiers.",
+      "risk": "Can feel like a museum wall display if diagrams lack scannable routing steps below the fold.",
+      "raised": [
+        {
+          "from": "signals-instruments-split-flap-concourse",
+          "raise": "Added a compact deterministic routing-schedule ledger pairing sample inputs with tier outcomes and timing limits."
+        },
+        {
+          "from": "clouds-storms-auroras-iridescent-cloud-edge",
+          "raise": "Brought explicit tested-versus-experimental status labels directly alongside citations and privacy notes."
+        },
+        {
+          "from": "vernacular-ephemera-vhs-rental-wall",
+          "raise": "Made absent or unverified capabilities visually explicit with neutral status tags rather than hiding boundaries."
+        }
+      ],
+      "comp": ".impeccable/mocks/decision/assigned.png"
+    },
+    {
+      "id": "model-pick",
+      "kind": "pick",
+      "label": "University Research Monograph",
+      "kicker": "IMPECCABLE’S PICK",
+      "lineage": "Academic monograph spreads with narrow marginalia notes",
+      "thesis": "Let calm long-form typography lead in a 68ch reading column while a narrow right margin rail holds research citations and test caveats.",
+      "palette": [
+        "#2A4638",
+        "#F2EBD8",
+        "#FAF6EB",
+        "#D2C8B0"
+      ],
+      "materials": [
+        "uncoated cream stock",
+        "margin footnote rules",
+        "tabular figure captions"
+      ],
+      "viewport": "Centered scholarly title header with primary GitHub action paired beside an interactive margin table linking each routing claim to its paper and code file.",
+      "risk": "Familiar academic format; most documentation sites in this category lean toward single-column prose.",
+      "comp": ".impeccable/mocks/decision/model-pick.png"
+    },
+    {
+      "id": "challenger-cloud-edge",
+      "kind": "challenger",
+      "catalogId": "clouds-storms-auroras-iridescent-cloud-edge",
+      "label": "Atmospheric Field Observation",
+      "verdict": "competitive",
+      "lineage": "Iridescent cloud-edge atmospheric optics guides",
+      "thesis": "Present routing and cloud cooling-water research as transparent observational states that distinguish verified measurements from open uncertainty.",
+      "palette": [
+        "#F2EBD8",
+        "#2A4638",
+        "#FAF6EB",
+        "#D2C8B0"
+      ],
+      "materials": [
+        "wide airy margins",
+        "thin humanist typography",
+        "observational comparison bands"
+      ],
+      "viewport": "High-margin open sky-toned placard opening with explicit uncertainty indicators beside water-footprint estimates and routing states.",
+      "case": "Wins on honest observation framing and spacious calm; loses narrowly because atmospheric pastel accents compete with BASICs' pinned Forest & Cream palette.",
+      "risk": "Can read overly clinical if stripped of practical student project grounding.",
+      "comp": ".impeccable/mocks/decision/challenger-cloud.png",
+      "hero": "https://impeccable.style/worlds/cards/clouds-storms-auroras-iridescent-cloud-edge-hero.webp"
+    },
+    {
+      "id": "challenger-split-flap",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-split-flap-concourse",
+      "label": "Concourse Routing Schedule",
+      "verdict": "competitive",
+      "lineage": "Railway split-flap departure concourse boards",
+      "thesis": "Show BASICs purely as an unblinking deterministic dispatch table where every query lands in Local Rules, Offline Cards, Chipset Model, or Refusal.",
+      "palette": [
+        "#182920",
+        "#F2EBD8",
+        "#2A4638",
+        "#FCD34D"
+      ],
+      "materials": [
+        "condensed display headings",
+        "matte dark slate cells",
+        "ruled deterministic rows"
+      ],
+      "viewport": "Full-width dark forest dispatch header paired with a live deterministic route matrix showing exact latency and network status per example.",
+      "case": "Crystal-clear mental model of deterministic query sorting; loses on dark-board eye strain across long reading and the pinned cream canvas.",
+      "risk": "Dark board styling can look heavier than a student research showcase.",
+      "comp": ".impeccable/mocks/decision/challenger-flap.png",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-split-flap-concourse-hero.webp"
+    },
+    {
+      "id": "challenger-silkscreen",
+      "kind": "challenger",
+      "catalogId": "design-canon-factory-silkscreen-loft",
+      "label": "Silkscreen Loft",
+      "verdict": "declined",
+      "lineage": "Warhol Factory metallic silkscreen loft",
+      "thesis": "Repeat identical halftone frames in off-register metallic prints.",
+      "palette": [
+        "#D4D4D8",
+        "#18181B",
+        "#EC4899"
+      ],
+      "materials": [
+        "silver foil ground",
+        "halftone ink"
+      ],
+      "viewport": "Repeated grid of silkscreen prints.",
+      "case": "Pop-art foil and neon magenta fight the calm, verifiable student-research tone.",
+      "kept": "Regular serial spacing across numbered comparison sections.",
+      "risk": "Fails readability and palette requirements.",
+      "hero": "https://impeccable.style/worlds/cards/design-canon-factory-silkscreen-loft-hero.webp"
+    },
+    {
+      "id": "challenger-vhs",
+      "kind": "challenger",
+      "catalogId": "vernacular-ephemera-vhs-rental-wall",
+      "label": "VHS Rental Wall",
+      "verdict": "declined",
+      "lineage": "1990s neighborhood video rental shelf",
+      "thesis": "Organize sections as neon-lit genre tape spines with out-of-stock shelf tags.",
+      "palette": [
+        "#111827",
+        "#EF4444",
+        "#FACC15"
+      ],
+      "materials": [
+        "clamshell tape cases",
+        "bright shelf tags"
+      ],
+      "viewport": "Sideways shelf rows with rental availability stickers.",
+      "case": "Lurid video-store aesthetic clashes with an educational computational modelling project.",
+      "kept": "High-visibility status tags that separate verified work from experimental gaps.",
+      "risk": "Reads like entertainment nostalgia rather than school research.",
+      "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-vhs-rental-wall-hero.webp"
+    },
+    {
+      "id": "challenger-one-bit",
+      "kind": "challenger",
+      "catalogId": "medium-native-one-bit-desktop",
+      "label": "Early One-Bit Desktop",
+      "verdict": "declined",
+      "lineage": "1984 monochrome bitmapped desktop chrome",
+      "thesis": "Wrap every explanation in dithered black-and-white classic window frames.",
+      "palette": [
+        "#FFFFFF",
+        "#000000"
+      ],
+      "materials": [
+        "1-bit stipple dither",
+        "pixel title bars"
+      ],
+      "viewport": "Overlapping monochrome desktop windows.",
+      "case": "Clever technical nod, but strips BASICs' Forest & Cream palette and crowds narrow mobile viewports.",
+      "kept": "Crisp monochrome line diagrams inside architectural explanations.",
+      "risk": "Retro window chrome distracts from project facts.",
+      "hero": "https://impeccable.style/worlds/cards/medium-native-one-bit-desktop-hero.webp"
+    },
+    {
+      "id": "challenger-understory",
+      "kind": "challenger",
+      "catalogId": "dream-surreal-impossible-worlds-luminescent-alien-understory",
+      "label": "Luminescent Forest Understory",
+      "verdict": "declined",
+      "lineage": "Glowing nocturnal alien canopy",
+      "thesis": "Render explanations over pitch-black glowing root veins.",
+      "palette": [
+        "#090D0B",
+        "#22D3EE",
+        "#C084FC"
+      ],
+      "materials": [
+        "dark loam ground",
+        "phosphor glow paths"
+      ],
+      "viewport": "Glowing neon network fading in on cursor proximity.",
+      "case": "Bioluminescent neon glow violates the no-glowing-gradient constraint and reduces daylight legibility.",
+      "kept": "Clear visual highlighting of the active route node in sequence diagrams.",
+      "risk": "Triggers synthetic AI-art tropes.",
+      "hero": "https://impeccable.style/worlds/cards/dream-surreal-impossible-worlds-luminescent-alien-understory-hero.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "comp",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "Quiet Editorial Product Explainer",
+    "thesis": "Spacious clean documentation landing layout with clear section bands, crisp diagram plates, and direct GitHub link.",
+    "palette": [
+      "#2A4638",
+      "#F2EBD8",
+      "#FAF6EB",
+      "#D2C8B0"
+    ],
+    "materials": [
+      "clean typographic spacing",
+      "hairline border cards",
+      "mounted diagrams"
+    ],
+    "viewport": "Balanced hero header with project title, one-sentence summary, primary GitHub button, and calm architectural section flow below.",
+    "risk": "Plays straight into expected clean-product conventions; high clarity, lower structural surprise.",
+    "comp": ".impeccable/mocks/decision/canon.png"
+  },
+  "steer": true
+}
